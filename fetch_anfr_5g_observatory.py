@@ -118,7 +118,7 @@ def render_chart(snap: dict, out_png: Path) -> None:
     dr.line([0, 138, W, 138], fill="#C7BFA8", width=3)
 
     f_kicker = load_font(19, bold=True)
-    f_title = load_font(38, bold=True, serif=True)
+    f_title = load_font(30, bold=True, serif=True)
     f_sub = load_font(20, bold=False)
     f_sec = load_font(23, bold=True, serif=True)
     f_op = load_font(21, bold=True)
