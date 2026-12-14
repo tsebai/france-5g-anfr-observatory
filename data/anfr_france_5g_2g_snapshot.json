@@ -1,0 +1,44 @@
+{
+  "source": "ANFR Open Data (data.anfr.fr, Licence Ouverte v2.0 Etalab)",
+  "observatory_summary_date": "2026-10-29",
+  "station_database_update": "2026-12-10",
+  "total_radio_transmitters_france": 808835,
+  "operators_metropolitan_france": {
+    "ORANGE": {
+      "5G_total_in_service": 19181,
+      "5G_total_authorized": 21132,
+      "5G_3500_in_service": 14990,
+      "5G_2100_in_service": 4146,
+      "5G_700_in_service": 14193,
+      "2G_total_in_service": 7310,
+      "2G_monthly_delta": -6815
+    },
+    "FREE MOBILE": {
+      "5G_total_in_service": 23801,
+      "5G_total_authorized": 26442,
+      "5G_3500_in_service": 11534,
+      "5G_2100_in_service": 41,
+      "5G_700_in_service": 22617,
+      "2G_total_in_service": 0,
+      "2G_monthly_delta": 0
+    },
+    "BOUYGUES TELECOM": {
+      "5G_total_in_service": 19763,
+      "5G_total_authorized": 22689,
+      "5G_3500_in_service": 11584,
+      "5G_2100_in_service": 19601,
+      "5G_700_in_service": 0,
+      "2G_total_in_service": 19207,
+      "2G_monthly_delta": 24
+    },
+    "SFR": {
+      "5G_total_in_service": 17260,
+      "5G_total_authorized": 20152,
+      "5G_3500_in_service": 10949,
+      "5G_2100_in_service": 12756,
+      "5G_700_in_service": 0,
+      "2G_total_in_service": 20279,
+      "2G_monthly_delta": -9
+    }
+  }
+}
