@@ -1,8 +1,8 @@
 {
   "source": "ANFR Open Data (data.anfr.fr, Licence Ouverte v2.0 Etalab)",
   "observatory_summary_date": "2026-10-29",
-  "station_database_update": "2026-12-10",
-  "total_radio_transmitters_france": 808835,
+  "station_database_update": "2026-12-17",
+  "total_radio_transmitters_france": 802623,
   "operators_metropolitan_france": {
     "ORANGE": {
       "5G_total_in_service": 19181,
